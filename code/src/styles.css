@@ -1,0 +1,73 @@
+/*@font-face{
+	font-family:'HelveticaNeue';
+	src: url('./font/HelveticaNeue.ttc');
+}*/
+body {
+	font-family:'Helvetica Neue' !important;
+}
+
+.container{
+    position: relative;
+}
+
+.sheet{
+    width: 2550px !important;
+    color: #000000;
+    padding-top: 10px;
+}
+
+.logo{
+    height: 42.24px;
+    width: 154.56px;
+    text-align: center;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.row-pictures{
+    margin: 0px !important;
+}
+
+h3 {
+    vertical-align:bottom;
+    margin-bottom:0px !important;
+    margin-top:8px !important;
+}
+
+.pic{
+    /*width: 138.24px !important;
+    height: 2.45in !important;*/
+    padding-left: 0px !important;
+    padding-right: 0px !important;
+    padding-top: 15px !important;
+    padding-bottom: 15px !important;
+}
+
+.loteria-slot{
+    max-width: 140px !important;
+    max-height: 210px !important;
+    border: 1px solid #000000;
+    text-align: center;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    overflow: hidden;
+}
+
+.slot-desc{
+    position: absolute;
+    background-color: #ffffff40;
+    top: 81%;
+    text-align: center;
+    width: 100% !important;
+}
+
+.slot-num{
+    position: absolute;
+    background-color: #ffffff0f;
+    top: 7.2%;
+    text-align: center;
+    left: 10% !important;
+    width: 25px;
+}
